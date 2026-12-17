@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#08091c">
+<title>Thistle | Privacy Without Borders</title>
+<meta name="description" content="Discover Thistle VPN, Thistle TV and Thistle Cleaner. Scottish roots. Global connections.">
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #08091c;
+  color: #f6f3ff;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  min-height: 82px;
+  padding: 14px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: rgba(5,7,22,.96);
+  border-bottom: 1px solid #39215f;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 27px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.brand img {
+  width: 62px;
+  height: 52px;
+  object-fit: contain;
+}
+
+.brand span { color: #bd55ff; }
+
+nav { display: flex; gap: 28px; flex-wrap: wrap; }
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover { color: #cf70ff; }
+
+.hero {
+  text-align: center;
+  padding: 65px 20px 75px;
+  background:
+    radial-gradient(ellipse at 50% 5%, #54217d 0%, transparent 55%),
+    radial-gradient(ellipse at 15% 75%, #32134d 0%, transparent 40%),
+    linear-gradient(145deg,#10132e,#08091c 75%);
+  border-bottom: 1px solid #55218b;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero:after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  background: linear-gradient(transparent,rgba(117,42,184,.13));
+  pointer-events: none;
+}
+
+.hero-logo {
+  width: min(90%, 610px);
+  height: auto;
+  display: block;
+  margin: 0 auto 25px;
+  filter: drop-shadow(0 0 25px #8734c7);
+}
+
+.hero h1 {
+  font-size: clamp(38px,7vw,70px);
+  letter-spacing: 5px;
+  line-height: 1.2;
+}
+
+.purple { color: #c45aff; }
+
+.hero h2 {
+  font-size: clamp(19px,3vw,27px);
+  font-weight: normal;
+  margin: 8px 0;
+}
+
+.hero p {
+  color: #d5c8e8;
+  font-size: 17px;
+  margin-bottom: 28px;
+}
+
+.button {
+  display: inline-block;
+  padding: 13px 28px;
+  border: 1px solid #c15aff;
+  border-radius: 13px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  background: linear-gradient(120deg,#7122bd,#a12de2);
+  box-shadow: 0 0 18px #7524b966;
+  margin: 6px;
+}
+
+.button.secondary {
+  background: transparent;
+}
+
+.section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 65px 22px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 34px;
+  margin-bottom: 38px;
+}
+
+.section-title:after {
+  content: "";
+  display: block;
+  width: 110px;
+  height: 3px;
+  margin: 12px auto;
+  background: #bd55ff;
+  box-shadow: 0 0 12px #bd55ff;
+}
+
+.apps {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 24px;
+}
+
+.app-card {
+  background: linear-gradient(145deg,#17142d,#0d1025);
+  border: 1px solid #65319b;
+  border-radius: 19px;
+  padding: 22px;
+  text-align: center;
+  transition: .25s;
+}
+
+.app-card:hover {
+  transform: translateY(-5px);
+  border-color: #c45aff;
+  box-shadow: 0 0 25px #7425aa55;
+}
+
+.app-card img {
+  width: 100%;
+  height: 165px;
+  object-fit: contain;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.app-card h3 {
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.app-card p {
+  color: #c9c2d7;
+  min-height: 78px;
+  font-size: 15px;
+}
+
+.app-card .button {
+  margin-top: 18px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 15px;
+  padding: 30px 15px;
+  background: #111027;
+  border-top: 1px solid #51277b;
+  border-bottom: 1px solid #51277b;
+  text-align: center;
+}
+
+.feature {
+  padding: 12px;
+  color: #d7c9ed;
+}
+
+.feature strong {
+  display: block;
+  color: #ce75ff;
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.about {
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+  color: #cfc5dc;
+}
+
+footer {
+  padding: 35px 20px;
+  border-top: 1px solid #53227e;
+  text-align: center;
+  background: #050615;
+  color: #bdb0cf;
+}
+
+footer strong {
+  color: #cb6aff;
+  font-size: 22px;
+}
+
+footer p { margin-top: 8px; font-size: 13px; }
+
+@media(max-width:800px) {
+  header { flex-direction: column; }
+  nav { justify-content: center; gap: 17px; }
+  .apps { grid-template-columns: 1fr; }
+  .app-card p { min-height: auto; }
+  .features { grid-template-columns: repeat(2,1fr); }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">
+    <img src="ThistleLogo.png" alt="Thistle emblem">
+    <div>THISTLE <span>VPN</span></div>
+  </div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#apps">Apps</a>
+    <a href="#about">About</a>
+    <a href="#support">Support</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+
+  <img class="hero-logo"
+       src="ThistleLogo.png"
+       alt="Thistle – Privacy Without Borders">
+
+  <h1>THISTLE <span class="purple">VPN</span></h1>
+  <h2>Privacy without borders</h2>
+  <p>Scottish roots. Global connections.</p>
+
+  <a class="button" href="#apps">Discover Our Apps ↓</a>
+  <a class="button secondary" href="#about">Learn More →</a>
+
+</section>
+
+<section class="section" id="apps">
+
+  <h2 class="section-title">Our Apps</h2>
+
+  <div class="apps">
+
+    <article class="app-card">
+      <img src="NEW_THISTLE_VPN.jpg" alt="Thistle VPN">
+      <h3>Thistle <span class="purple">VPN</span></h3>
+      <p>Secure, private VPN connectivity with a simple activation experience.</p>
+      <a class="button" href="#support">Download APK</a>
+    </article>
+
+    <article class="app-card">
+      <img src="Thistle_Tv.png" alt="Thistle TV">
+      <h3>Thistle <span class="purple">TV</span></h3>
+      <p>Your Thistle TV experience, designed for compatible Android TV devices.</p>
+      <a class="button" href="#support">Download APK</a>
+    </article>
+
+    <article class="app-card">
+      <img src="NewCleaner.png" alt="Thistle Cleaner">
+      <h3>Thistle Cleaner</h3>
+      <p>Useful tools and a cleaner experience for your Android TV device.</p>
+      <a class="button" href="#support">Download APK</a>
+    </article>
+
+  </div>
+</section>
+
+<section class="features">
+  <div class="feature">
+    <strong>Privacy</strong>
+    Built with privacy in mind
+  </div>
+  <div class="feature">
+    <strong>Connectivity</strong>
+    Global connections
+  </div>
+  <div class="feature">
+    <strong>Thistle Apps</strong>
+    A growing software range
+  </div>
+  <div class="feature">
+    <strong>Android</strong>
+    Phones, boxes and tablets
+  </div>
+</section>
+
+<section class="section" id="about">
+  <h2 class="section-title">Scottish Roots. Global Connections.</h2>
+  <div class="about">
+    <p>
+      Welcome to Thistle. A Scottish-rooted software brand
+      bringing together connectivity, entertainment and
+      useful tools through the Thistle app range.
+    </p>
+  </div>
+</section>
+
+<section class="section" id="support">
+  <h2 class="section-title">Support & Downloads</h2>
+  <div class="about">
+    <p>
+      Our latest app releases and installation information
+      will be available here.
+    </p>
+    <p style="margin-top:15px">
+      Updated downloads coming soon.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <strong>THISTLE VPN</strong>
+  <p>Privacy without borders.</p>
+  <p>Scottish roots. Global connections.</p>
+  <p>© 2026 Thistle. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
